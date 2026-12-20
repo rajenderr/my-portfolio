@@ -12,6 +12,10 @@ export const metadata: Metadata = {
     template: "%s | Rajender Rajan",
   },
 
+  verification: {
+    google: "8bHK2HJhR2VH-AUHriASquuwGt_eV5FDDCA0x5HJRN0",
+  },
+  
   description:
     "Rajender Rajan's professional portfolio showcasing 10+ years of experience in Drupal engineering, solution architecture, headless applications, React, Next.js, AWS and cloud solutions.",
 
