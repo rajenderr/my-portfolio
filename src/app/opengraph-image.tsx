@@ -1,8 +1,6 @@
 
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
-
 export const alt =
   "Rajender Rajan - Drupal Technical Lead and Solution Architect";
 
