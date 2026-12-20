@@ -2,7 +2,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Rajender Rajan - Drupal Technical Lead and Solution Architect";
+  "Rajinder Rajan - Drupal Technical Lead and Solution Architect";
 
 export const size = {
   width: 1200,
@@ -46,7 +46,7 @@ export default function OpenGraphImage() {
             lineHeight: 1.2,
           }}
         >
-          Rajender Rajan
+          Rajinder Rajan
         </div>
 
         <div

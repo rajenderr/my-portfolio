@@ -65,7 +65,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-7 flex flex-col gap-3 border-t border-white/5 pt-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Rajender Rajan. All rights reserved.</p>
+          <p>© 2026 Rajinder Rajan. All rights reserved.</p>
 
           <p>
             Designed &amp; developed with Next.js, React and Tailwind CSS.

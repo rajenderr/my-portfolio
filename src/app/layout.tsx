@@ -8,21 +8,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Rajender Rajan | Drupal Technical Lead & Solution Architect",
-    template: "%s | Rajender Rajan",
+    default: "Rajinder Rajan | Drupal Technical Lead & Solution Architect",
+    template: "%s | Rajinder Rajan",
   },
 
   verification: {
     google: "8bHK2HJhR2VH-AUHriASquuwGt_eV5FDDCA0x5HJRN0",
   },
-  
-  description:
-    "Rajender Rajan's professional portfolio showcasing 10+ years of experience in Drupal engineering, solution architecture, headless applications, React, Next.js, AWS and cloud solutions.",
 
-  applicationName: "Rajender Rajan Portfolio",
+  description:
+    "Rajinder Rajan's professional portfolio showcasing 10+ years of experience in Drupal engineering, solution architecture, headless applications, React, Next.js, AWS and cloud solutions.",
+
+  applicationName: "Rajinder Rajan Portfolio",
 
   keywords: [
-    "Rajender Rajan",
+    "Rajinder Rajan",
     "Drupal Technical Lead",
     "Solution Architect",
     "Drupal Developer",
@@ -37,27 +37,27 @@ export const metadata: Metadata = {
     "Technical Leadership",
   ],
 
-  authors: [{ name: "Rajender Rajan" }],
-  creator: "Rajender Rajan",
-  publisher: "Rajender Rajan",
+  authors: [{ name: "Rajinder Rajan" }],
+  creator: "Rajinder Rajan",
+  publisher: "Rajinder Rajan",
 
   alternates: {
     canonical: "/",
   },
 
   openGraph: {
-    title: "Rajender Rajan | Drupal Technical Lead & Solution Architect",
+    title: "Rajinder Rajan | Drupal Technical Lead & Solution Architect",
     description:
       "Explore my portfolio covering enterprise Drupal, solution architecture, headless development, modern frontend technologies and cloud infrastructure.",
     url: siteUrl,
-    siteName: "Rajender Rajan Portfolio",
+    siteName: "Rajinder Rajan Portfolio",
     locale: "en_US",
     type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Rajender Rajan | Drupal Technical Lead & Solution Architect",
+    title: "Rajinder Rajan | Drupal Technical Lead & Solution Architect",
     description:
       "Drupal Technical Lead | Solution Architect | Headless & Cloud Solutions. Explore my professional portfolio.",
   },
