@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://my-portfolio-xi-ruddy-84.vercel.app";
+const siteUrl = "https://www.rajinderrajan.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -46,10 +46,10 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
+    url: siteUrl,
     title: "Rajinder Rajan | Drupal Technical Lead & Solution Architect",
     description:
       "Explore my portfolio covering enterprise Drupal, solution architecture, headless development, modern frontend technologies and cloud infrastructure.",
-    url: siteUrl,
     siteName: "Rajinder Rajan Portfolio",
     locale: "en_US",
     type: "website",
