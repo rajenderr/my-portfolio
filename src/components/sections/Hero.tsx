@@ -87,7 +87,7 @@ export default function Hero() {
           <div className="mt-9 flex flex-wrap gap-3">
             <Link
               href="/#projects"
-              className="inline-flex items-center gap-2 rounded-lg bg-indigo-500 px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-indigo-400 sm:px-6"
+              className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-500 px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-indigo-400 sm:px-6"
             >
               Explore My Work
               <ArrowUpRight size={18} />

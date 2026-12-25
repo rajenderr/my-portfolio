@@ -205,7 +205,7 @@ export default function ReactCodeShowcase() {
               <p className="text-xs font-semibold text-slate-300">
                 Separation of concerns
               </p>
-              <p className="mt-2 text-xs leading-6 text-slate-500">
+              <p className="mt-2 text-xs leading-6 text-slate-300">
                 Data contracts define the structure, components handle
                 presentation, and the page composes the pieces.
               </p>

@@ -28,11 +28,11 @@ export default function Footer() {
               Portfolio<span className="text-cyan-400">.</span>
             </Link>
 
-            <p className="mt-2 text-xs leading-6 text-slate-500">
+            <p className="mt-2 text-xs leading-6 text-slate-300">
               Drupal Technical Lead | Solution Architect
             </p>
 
-            <p className="text-xs text-slate-500">
+            <p className="text-xs text-slate-300">
               Headless &amp; Cloud Solutions
             </p>
           </div>
@@ -64,7 +64,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-7 flex flex-col gap-3 border-t border-white/5 pt-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-7 flex flex-col gap-3 border-t border-white/5 pt-5 text-xs text-slate-300 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Rajinder Rajan. All rights reserved.</p>
 
           <p>

@@ -43,7 +43,7 @@ export default function Contact() {
 
             <a
               href="mailto:rajan.gcd@gmail.com"
-              className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-indigo-500 px-7 py-4 text-sm font-semibold text-white transition hover:bg-indigo-400 sm:mt-9 sm:text-base"
+              className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-500 px-7 py-4 text-sm font-semibold text-white transition hover:bg-indigo-400 sm:mt-9 sm:text-base"
             >
               <Mail size={18} />
               Get In Touch
